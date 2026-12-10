@@ -9,7 +9,7 @@ terraform {
       version = "2.13.0"
     }
   }
-  required_version = ">= 1.11.0, < 1.17.0"
+  required_version = ">= 1.11.0, < 1.20.0"
 }
 
 provider "azurerm" {
