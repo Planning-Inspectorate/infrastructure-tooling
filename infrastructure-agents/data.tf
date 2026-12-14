@@ -13,7 +13,7 @@ data "azurerm_virtual_network" "tooling" {
 }
 
 data "azurerm_image" "azure_agents" {
-  name                = "azure-agents-gen2-2026-10-22-1309"
+  name                = "azure-agents-gen2-2026-12-14-1325"
   resource_group_name = data.azurerm_resource_group.tooling.name
 }
 
