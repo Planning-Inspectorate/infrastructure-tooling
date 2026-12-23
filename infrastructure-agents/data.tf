@@ -18,7 +18,7 @@ data "azurerm_image" "azure_agents" {
 }
 
 data "azurerm_image" "azure_agents_test" {
-  name                = "azure-agents-gen2-2026-10-22-1309"
+  name                = "azure-agents-gen2-2026-12-14-1325"
   resource_group_name = data.azurerm_resource_group.tooling.name
 }
 
