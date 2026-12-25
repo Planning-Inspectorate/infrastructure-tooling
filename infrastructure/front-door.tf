@@ -9,7 +9,7 @@ resource "azurerm_cdn_frontdoor_profile" "common" {
 
 # Shared endpoints, one for each service
 resource "azurerm_cdn_frontdoor_endpoint" "common" {
-  for_each = toset(["appeals", "applications", "crowndev", "template", "scheduling", "peas", "local-plans", "ada"])
+  for_each = toset(["appeals", "applications", "crowndev", "template", "scheduling", "peas", "local-plans", "ada", "prototypes"])
 
   name                     = "pins-fde-${each.key}"
   cdn_frontdoor_profile_id = azurerm_cdn_frontdoor_profile.common.id
